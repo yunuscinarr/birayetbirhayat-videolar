@@ -8,9 +8,9 @@ spec = {"work": "/tmp/is", "vo": "vo.mp3", "logo": "logo.png", "out": "out.mp4",
   "logoAt": 12.9}
 beats a/b = videodaki saniye (seslendirme kelime zamanı + voDelay). Son beat logoAt'ta bitsin."""
 import json, os, subprocess, sys
-S = json.load(open(sys.argv[1])); W = S["work"]; os.makedirs(W + "/seg", exist_ok=True); os.makedirs(W + "/txt", exist_ok=True)
 HERE = os.path.dirname(os.path.abspath(__file__))
-FW = "/usr/share/fonts/opentype/urw-base35/C059-Bold.otf"; FS = "/usr/share/fonts/opentype/urw-base35/Z003-MediumItalic.otf"
+S = json.load(open(sys.argv[1])); W = S["work"]; os.makedirs(W + "/seg", exist_ok=True); os.makedirs(W + "/txt", exist_ok=True)
+FW = HERE + "/fonts/C059-Bold.otf"; FS = HERE + "/fonts/Z003-MediumItalic.otf"  # URW base35 (AGPL + font istisnası)
 def run(a): subprocess.run(a, check=True)
 segs = []
 for i, s in enumerate(S["scenes"]):
