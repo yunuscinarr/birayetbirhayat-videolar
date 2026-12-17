@@ -1,7 +1,7 @@
 {
   "aciklama": "Video otomasyonunun defteri. Kullanılan ayet/hadisler tekrar edilmez. video_aktif=false ise üretim durur.",
   "video_aktif": true,
-  "uretilen": 35,
+  "uretilen": 36,
   "ses": {
     "flow_id": "0JNo8fT6VW6f0yGE54Ci",
     "model_id": "eleven_v4",
@@ -10,14 +10,14 @@
     "voice_id": "She0IVAZSPQ68t5muAJV"
   },
   "kredi": {
-    "checkedAt": "2026-12-17T08:43:18Z",
+    "checkedAt": "2026-12-17T08:59:07Z",
     "limit": 10000,
     "notifiedAt": null,
     "out": false,
-    "remaining": 9768,
+    "remaining": 9527,
     "resetAt": "2027-01-15T18:37:30Z",
-    "kontrol": "2026-12-17T08:43:18Z",
-    "kalan": 9768
+    "kontrol": "2026-12-17T08:59:07Z",
+    "kalan": 9527
   },
   "kullanilan": [
     {
@@ -235,6 +235,12 @@
       "title": "Göz Aydınlığı — Furkân 74",
       "verse": "Furkân 74",
       "concept": "Zümrüt-turkuaz mehtaplı nilüfer gölünde iki kuğu; “eşlerimizden” sözüyle yaklaşıp boyunlarıyla kalp oluşturuyorlar, “çocuklarımızdan” ile yavruları beliriyor, “göz aydınlığı” sözüyle gök gül pembesine dönüyor, nilüferler ışıyarak açıyor"
+    },
+    {
+      "n": 36,
+      "title": "Buzlu Pencere — Nahl 18",
+      "verse": "Nahl 18",
+      "concept": "Kış akşamı buz tutmuş pencere; pervazda sümbül, ekmek, çay ve portakallar; “nimetlerini” sözüyle buz çözülüyor, ağaçlar çiçekleniyor, “saymaya/sayıp” sözleriyle nimetler tek tek ışıldıyor, “bitiremezsiniz” ile sayısız çiçek, yaprak ve kuş, altın güneş"
     }
   ]
 }
