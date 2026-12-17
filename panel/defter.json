@@ -1,7 +1,7 @@
 {
   "aciklama": "Video otomasyonunun defteri. Kullanılan ayet/hadisler tekrar edilmez. video_aktif=false ise üretim durur.",
   "video_aktif": true,
-  "uretilen": 34,
+  "uretilen": 35,
   "ses": {
     "flow_id": "0JNo8fT6VW6f0yGE54Ci",
     "model_id": "eleven_v4",
@@ -10,14 +10,14 @@
     "voice_id": "She0IVAZSPQ68t5muAJV"
   },
   "kredi": {
-    "checkedAt": "2026-12-17T08:31:53Z",
+    "checkedAt": "2026-12-17T08:43:18Z",
     "limit": 10000,
     "notifiedAt": null,
     "out": false,
-    "remaining": 9901,
+    "remaining": 9768,
     "resetAt": "2027-01-15T18:37:30Z",
-    "kontrol": "2026-12-17T08:31:53Z",
-    "kalan": 9901
+    "kontrol": "2026-12-17T08:43:18Z",
+    "kalan": 9768
   },
   "kullanilan": [
     {
@@ -229,6 +229,12 @@
       "title": "Kuyudaki Bereket — Kasas 24",
       "verse": "Kasas 24",
       "concept": "Mor alacakaranlıkta kurak toprağın kesitinde boş taş kuyu, inen kova ve solmuş hurma ağacı; “hayra” sözüyle yeraltı su damarları ışıldıyor, “muhtacım” sözüyle su yükselip taşıyor, güneş doğuyor, toprak çiçekleniyor, hurma yeşerip meyve veriyor"
+    },
+    {
+      "n": 35,
+      "title": "Göz Aydınlığı — Furkân 74",
+      "verse": "Furkân 74",
+      "concept": "Zümrüt-turkuaz mehtaplı nilüfer gölünde iki kuğu; “eşlerimizden” sözüyle yaklaşıp boyunlarıyla kalp oluşturuyorlar, “çocuklarımızdan” ile yavruları beliriyor, “göz aydınlığı” sözüyle gök gül pembesine dönüyor, nilüferler ışıyarak açıyor"
     }
   ]
 }
