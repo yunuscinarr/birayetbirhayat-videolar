@@ -1,226 +1,234 @@
 {
- "aciklama": "Video otomasyonunun defteri. Kullanılan ayet/hadisler tekrar edilmez. video_aktif=false ise üretim durur.",
- "video_aktif": true,
- "uretilen": 33,
- "ses": {
-  "flow_id": "0JNo8fT6VW6f0yGE54Ci",
-  "model_id": "eleven_v4",
-  "name": "Atakan - Deep, Rich & Epic",
-  "provider": "ElevenLabs",
-  "voice_id": "She0IVAZSPQ68t5muAJV"
- },
- "kredi": {
-  "checkedAt": "2026-12-16T05:38:00Z",
-  "limit": 10000,
-  "notifiedAt": null,
-  "out": false,
-  "remaining": 204,
-  "resetAt": "2026-12-12T10:37:54Z"
- },
- "kullanilan": [
-  {
-   "n": 0,
-   "title": "Kaynak video (kullanıcının)",
-   "verse": "İsrâ 24",
-   "concept": "Pencere siluetinde baba çocuğunu besliyor; önde oğul yaşlı babasını karışıkla besliyor"
+  "aciklama": "Video otomasyonunun defteri. Kullanılan ayet/hadisler tekrar edilmez. video_aktif=false ise üretim durur.",
+  "video_aktif": true,
+  "uretilen": 34,
+  "ses": {
+    "flow_id": "0JNo8fT6VW6f0yGE54Ci",
+    "model_id": "eleven_v4",
+    "name": "Atakan - Deep, Rich & Epic",
+    "provider": "ElevenLabs",
+    "voice_id": "She0IVAZSPQ68t5muAJV"
   },
-  {
-   "n": 1,
-   "title": "Aynı Patika — İsrâ 23",
-   "verse": "İsrâ 23",
-   "concept": "Gün batımı patikası; anne küçük oğlunu yürütüyor, tek planda zaman akıyor, oğul bastonlu annesinin elini tutuyor"
+  "kredi": {
+    "checkedAt": "2026-12-17T08:31:53Z",
+    "limit": 10000,
+    "notifiedAt": null,
+    "out": false,
+    "remaining": 9901,
+    "resetAt": "2027-01-15T18:37:30Z",
+    "kontrol": "2026-12-17T08:31:53Z",
+    "kalan": 9901
   },
-  {
-   "n": 2,
-   "title": "Üstünü Örtmek — İbrâhim 41",
-   "verse": "İbrâhim 41",
-   "concept": "Mehtaplı oda; anne yatakta uyuyan çocuğun üstüne battaniye örtüyor, geçişte pencere dışı ağaçtan şehre dönüyor, oğul koltukta uyuyakalan yaşlı annesinin üstünü örtüyor"
-  },
-  {
-   "n": 3,
-   "title": "Fırtınadan Sonra — İnşirah 5-6",
-   "verse": "İnşirah 5-6",
-   "concept": "Gece fırtınalı denizde fenerli küçük kayık; bulutlar aralanıyor, yağmur diniyor, pembe-altın şafak doğuyor"
-  },
-  {
-   "n": 4,
-   "title": "Durgun Göl — Ra’d 28",
-   "verse": "Ra'd 28",
-   "concept": "Şafakta sisli durgun göl; suya düşen damlanın halkaları yayılıp duruluyor, sazlıklar salınıyor, göl aynaya dönüyor"
-  },
-  {
-   "n": 5,
-   "title": "Bereket Tarlası — İbrâhim 7",
-   "verse": "İbrâhim 7",
-   "concept": "Sabah güneşinde buğday tarlası; topraktaki tek tohum filizlenip başağa dönüşüyor, “artıracağım” sözüyle ön planda yeni başaklar yükseliyor"
-  },
-  {
-   "n": 6,
-   "title": "Karda Bekleyen Ağaç — Bakara 153",
-   "verse": "Bakara 153",
-   "concept": "Kış gecesi karlı tepede yapraksız tek ağaç; kar yağıyor, “sabredenlerle beraberdir” sözüyle ağacın ardından amber ay doğuyor, dal uçlarında tomurcuklar ışıldıyor"
-  },
-  {
-   "n": 7,
-   "title": "Çölde Yağmur — Zümer 53",
-   "verse": "Zümer 53",
-   "concept": "Şafakta çatlamış kurak çöl; yağmur iniyor, “rahmetinden ümidinizi kesmeyin” sözüyle kumdan filizler ve çiçekler açıyor, ışınlar ve gökkuşağı"
-  },
-  {
-   "n": 8,
-   "title": "Kuşluk Vakti — Duhâ 1-3",
-   "verse": "Duhâ 1-3",
-   "concept": "Çivit mavisi gecede katman katman sisli dağlar ve çam siluetleri; yıldızlar sönerken güneş doğuyor, “Rabbin seni terk etmedi” sözüyle ışık huzmeleri ve kuş sürüsü"
-  },
-  {
-   "n": 9,
-   "title": "Evin Işıkları — Nûh 28",
-   "verse": "Nûh 28",
-   "concept": "Erik moru gecede tepede tek köy evi; dua okunurken “anne babamı” sözüyle pencereler teker teker yanıyor, “evime gireni” ile kapı ışığı patikaya dökülüyor, ateş böcekleri yükseliyor"
-  },
-  {
-   "n": 10,
-   "title": "Yuvadaki Şefkat — Lokmân 14",
-   "verse": "Lokmân 14",
-   "concept": "Yağmurlu bahar sabahı çiçekli dalda yuva; anne kuş yavrularını kanadıyla örtüyor, “zayıflık üstüne zayıflıkla” sözüyle yağmur diniyor, kanat açılıyor, güneş ışınları yuvaya düşüyor"
-  },
-  {
-   "n": 11,
-   "title": "Mağaradan Çıkış — Talâk 2-3",
-   "verse": "Talâk 2-3",
-   "concept": "Buz mavisi-turkuaz karanlık mağara; “bir çıkış yolu açar” sözüyle mağaranın ağzı aralanıyor, altın şafak güneşi ve ışık huzmeleri içeri doluyor, damlalar ışıldıyor, zeminde ışıktan yol beliriyor"
-  },
-  {
-   "n": 12,
-   "title": "Yokuştaki Yolcu — Bakara 286",
-   "verse": "Bakara 286",
-   "concept": "Sonbahar akşamı katman katman tepeler; sırtında yüküyle yokuşu çıkan küçük yolcu silueti; “gücünün yetmeyeceği” sözüyle bulutlar aralanıyor, güneş tepedeki ağacın ardından doğuyor, patika ışıkla aydınlanıyor, yapraklar savruluyor"
-  },
-  {
-   "n": 13,
-   "title": "Kuşların Su Kabı — Tirmizî, Birr 16",
-   "verse": "Tirmizî, Birr 16 (merhamet hadisi)",
-   "concept": "Bahar sabahı çiçek açmış badem ağacı; dibindeki taş su kabına “yeryüzündekilere” sözüyle kuşlar konup su içiyor, “gökteki” sözüyle güneş ışınları dallardan süzülüyor, pembe yapraklar savruluyor"
-  },
-  {
-   "n": 14,
-   "title": "Ay Işığında Sahil — Bakara 152",
-   "verse": "Bakara 152",
-   "concept": "Ay ışığında sakin sahil ve kayalık; dalgalar kıyıya gelip gidiyor, “ben de sizi anayım” sözüyle bulutlar aralanıyor, dolunay çıkıyor, denizde gümüş ay yolu parlıyor"
-  },
-  {
-   "n": 15,
-   "title": "Regaib Kandili — Mü'min 60",
-   "verse": "Mü'min 60",
-   "concept": "Yıldızlı gece ve ağaç siluetleri; kandil tebriki ve dua ayeti"
-  },
-  {
-   "n": "ornek",
-   "title": "Sözler tarzı örnek — Âl-i İmrân 139",
-   "verse": "Âl-i İmrân 139",
-   "concept": "Bu arada… yorulduğun günler için bir ayet; söze eşleşen hızlı gerçek hayat sahneleri"
-  },
-  {
-   "n": 16,
-   "title": "Nar Bahçesi — Hûd 115",
-   "verse": "Hûd 115",
-   "concept": "Şafakta taş avlulu bahçede genç nar ağacı; “iyilik” sözüyle çiçekler açıyor, “mükâfatını” sözüyle çiçekler kırmızı narlara dönüşüyor, güneş duvarın ardından doğuyor, huzmeler süzülüyor, kuş dala konuyor"
-  },
-  {
-   "n": 17,
-   "title": "Işıktan Köprü — Bakara 214",
-   "verse": "Bakara 214",
-   "concept": "Yeşim-zümrüt alacakaranlıkta sisli derin vadi; kenarda fenerli yolcu; “Allah'ın yardımı yakındır” sözüyle vadinin üstünde ışıktan köprü taş taş beliriyor, güneş doğup huzmeler yayılıyor, kuşlar geçiyor, yolcu köprüye adım atıyor"
-  },
-  {
-   "n": 20,
-   "title": "Çöl Gecesinde Ateş — Tâhâ 46",
-   "verse": "Tâhâ 46",
-   "concept": "Mor-lacivert çöl gecesinde kamp ateşi başında yalnız yolcu; “sizinle beraberim” sözüyle bulutlar aralanıp Samanyolu beliriyor, “görürüm” ile kayan yıldız ve yolcunun etrafını saran ışık"
-  },
-  {
-   "n": 18,
-   "title": "İki Çınar — Nisâ 36",
-   "verse": "Nisâ 36",
-   "concept": "İkindi vakti nehir kıyısında yaşlı, eğilmiş bir çınar ve genç bir çınar; “anne babaya iyilik edin” sözüyle genç ağacın dalı uzanıp yaşlı ağaca destek oluyor, yaşlı ağaç yeniden yapraklanıyor"
-  },
-  {
-   "n": 21,
-   "title": "Vakarla Yürüyen — Furkân 63",
-   "verse": "Furkân 63",
-   "concept": "İkindi güneşinde kızıl kaya kanyonunda toprak yol; vakarla yürüyen yolcu rüzgârın savurduğu tozda ilerliyor; “Selâm” sözüyle rüzgâr diniyor, toz çöküyor, yol kenarında beyaz çiçekler açıyor, kuşlar geçiyor"
-  },
-  {
-   "n": 22,
-   "title": "Yolu Bekleyen Baba — Yûsuf 87",
-   "verse": "Yûsuf 87",
-   "concept": "Soğuk mavi alacakaranlıkta tepede fenerli yaşlı baba ufka uzanan yolu bekliyor; “rahmetinden” sözüyle şafak pembeye dönüyor, güneş yolun ucunda doğuyor, yolda dönen iki yolcu beliriyor, kuşlar"
-  },
-  {
-   "n": 23,
-   "title": "Lavanta Tarlasında Af — Âl-i İmrân 134",
-   "verse": "Âl-i İmrân 134",
-   "concept": "Gök gürültülü mor akşamda lavanta tarlası ve tepede zeytin ağacı; “öfkelerini yutarlar” sözüyle şimşek ve yağmur diniyor, “affederler” ile bulutlar aralanıp güneş doğuyor, altın huzmeler tarlaya yayılıyor, kelebekler uçuşuyor"
-  },
-  {
-   "n": 24,
-   "title": "Ayçiçekleri Güne Dönüyor — Nahl 97",
-   "verse": "Nahl 97",
-   "concept": "Şafak öncesi gece mavisinde ayçiçeği tarlası; çiçekler boynu bükük; “güzel bir hayat” sözüyle güneş tepelerin ardından doğuyor, ayçiçekleri başını kaldırıp altın sarısı açıyor, arılar ve polenler uçuşuyor"
-  },
-  {
-   "n": 25,
-   "title": "Okyanusta Anne Balina — Ahkâf 15",
-   "verse": "Ahkâf 15",
-   "concept": "Derin okyanusta anne balina ve yavrusu; “zahmetle taşıdı” sözüyle anne yavrusunu sırtında ışığa doğru taşıyor, yüzeyden altın huzmeler iniyor, su lacivertten turkuaza dönüyor"
-  },
-  {
-   "n": 26,
-   "title": "Kuzey Işıklarında Dua — Bakara 186",
-   "verse": "Bakara 186",
-   "concept": "Karlı tundrada donmuş göl kıyısında fenerinin yanında el açmış yolcu; “ben çok yakınım” sözüyle kuzey ışıkları beliriyor ve göle yansıyor, “karşılık veririm” ile menekşe perdeler, kayan yıldız, parlayan fener"
-  },
-  {
-   "n": 27,
-   "title": "Babadan Oğula Fidan — Lokmân 17",
-   "verse": "Lokmân 17",
-   "concept": "Mercan-şeftali gün batımında tepede baba ile küçük oğlu el ele, yanlarında fidan; “sabret” sözüyle yıllar geçiyor: fidan ulu bir ağaca dönüşüyor, oğul büyüyüp bastonlu babasının elini tutuyor; “azim” sözüyle güneş huzmeleri ve ağaçtan kuşlar havalanıyor"
-  },
-  {
-   "n": 28,
-   "title": "Sisli Yamaçlarda Şafak — Duhâ 5",
-   "verse": "Duhâ 5",
-   "concept": "Sisli mavi-gri sabahta teraslı çay yamaçları ve bacası tüten köy evi; “verecek” sözüyle sis kalkıyor, güneş doğuyor, yamaçlar zümrüt yeşiline dönüyor; “razı olacaksın” ile altın huzmeler ve kuş sürüsü"
-  },
-  {
-   "n": 29,
-   "title": "Fırtınada Yanan Fener — Hadîd 4",
-   "verse": "Hadîd 4",
-   "concept": "Fırtınalı gece denizinde yelkenli; “O sizinle beraberdir” ile deniz feneri yanıyor, bulutlar aralanıyor, deniz duruluyor"
-  },
-  {
-   "n": 30,
-   "title": "Savanda Merhamet — Tirmizî, Birr 15",
-   "verse": "Tirmizî, Birr 15 (merhamet ve saygı hadisi)",
-   "concept": "Tozlu alacakaranlıkta su kenarında fil ailesi; “merhamet” sözüyle toz dağılıyor, dev güneş beliriyor, anne hortumunu yavrusuna uzatıyor; “saygı” sözüyle yaşlı fil ile anne hortumlarını kaldırıp selamlaşıyor, huzmeler ve kuşlar"
-  },
-  {
-   "n": 31,
-   "title": "Uçurtmalar — Rahmân 60",
-   "verse": "Rahmân 60",
-   "concept": "Bulutlu, rüzgârlı tepede dede ile torunu tek bir kırmızı uçurtma uçuruyor; “iyilikten başka” sözüyle bulutlar aralanıyor, güneş doğuyor, tepelerin ardından onlarca renkli uçurtma yükseliyor, çimenlerde çiçekler açıyor"
-  },
-  {
-   "n": 32,
-   "title": "Kozadan Kanada — Neml 62",
-   "verse": "Neml 62",
-   "concept": "Yağmurlu, loş bahçede dala asılı koza; “karşılık veren” sözüyle ışık iniyor, “sıkıntıyı gideren” sözüyle koza çatlıyor, içinden turuncu bir kelebek çıkıp kanatlanıyor, bahçe çiçek açıyor"
-  },
-  {
-   "n": 33,
-   "title": "Denize Giden Yol — Ankebût 69",
-   "verse": "Ankebût 69",
-   "concept": "Kuşbakışı gece kumsalında denize ulaşmaya çabalayan yavru deniz kaplumbağası; “yollarımıza” sözüyle kumda ışıktan bir yol açılıyor, deniz turkuaza dönüyor, dalga yavruyu denize alıyor, ardından kardeşleri geliyor"
-  }
- ]
+  "kullanilan": [
+    {
+      "n": 0,
+      "title": "Kaynak video (kullanıcının)",
+      "verse": "İsrâ 24",
+      "concept": "Pencere siluetinde baba çocuğunu besliyor; önde oğul yaşlı babasını karışıkla besliyor"
+    },
+    {
+      "n": 1,
+      "title": "Aynı Patika — İsrâ 23",
+      "verse": "İsrâ 23",
+      "concept": "Gün batımı patikası; anne küçük oğlunu yürütüyor, tek planda zaman akıyor, oğul bastonlu annesinin elini tutuyor"
+    },
+    {
+      "n": 2,
+      "title": "Üstünü Örtmek — İbrâhim 41",
+      "verse": "İbrâhim 41",
+      "concept": "Mehtaplı oda; anne yatakta uyuyan çocuğun üstüne battaniye örtüyor, geçişte pencere dışı ağaçtan şehre dönüyor, oğul koltukta uyuyakalan yaşlı annesinin üstünü örtüyor"
+    },
+    {
+      "n": 3,
+      "title": "Fırtınadan Sonra — İnşirah 5-6",
+      "verse": "İnşirah 5-6",
+      "concept": "Gece fırtınalı denizde fenerli küçük kayık; bulutlar aralanıyor, yağmur diniyor, pembe-altın şafak doğuyor"
+    },
+    {
+      "n": 4,
+      "title": "Durgun Göl — Ra’d 28",
+      "verse": "Ra'd 28",
+      "concept": "Şafakta sisli durgun göl; suya düşen damlanın halkaları yayılıp duruluyor, sazlıklar salınıyor, göl aynaya dönüyor"
+    },
+    {
+      "n": 5,
+      "title": "Bereket Tarlası — İbrâhim 7",
+      "verse": "İbrâhim 7",
+      "concept": "Sabah güneşinde buğday tarlası; topraktaki tek tohum filizlenip başağa dönüşüyor, “artıracağım” sözüyle ön planda yeni başaklar yükseliyor"
+    },
+    {
+      "n": 6,
+      "title": "Karda Bekleyen Ağaç — Bakara 153",
+      "verse": "Bakara 153",
+      "concept": "Kış gecesi karlı tepede yapraksız tek ağaç; kar yağıyor, “sabredenlerle beraberdir” sözüyle ağacın ardından amber ay doğuyor, dal uçlarında tomurcuklar ışıldıyor"
+    },
+    {
+      "n": 7,
+      "title": "Çölde Yağmur — Zümer 53",
+      "verse": "Zümer 53",
+      "concept": "Şafakta çatlamış kurak çöl; yağmur iniyor, “rahmetinden ümidinizi kesmeyin” sözüyle kumdan filizler ve çiçekler açıyor, ışınlar ve gökkuşağı"
+    },
+    {
+      "n": 8,
+      "title": "Kuşluk Vakti — Duhâ 1-3",
+      "verse": "Duhâ 1-3",
+      "concept": "Çivit mavisi gecede katman katman sisli dağlar ve çam siluetleri; yıldızlar sönerken güneş doğuyor, “Rabbin seni terk etmedi” sözüyle ışık huzmeleri ve kuş sürüsü"
+    },
+    {
+      "n": 9,
+      "title": "Evin Işıkları — Nûh 28",
+      "verse": "Nûh 28",
+      "concept": "Erik moru gecede tepede tek köy evi; dua okunurken “anne babamı” sözüyle pencereler teker teker yanıyor, “evime gireni” ile kapı ışığı patikaya dökülüyor, ateş böcekleri yükseliyor"
+    },
+    {
+      "n": 10,
+      "title": "Yuvadaki Şefkat — Lokmân 14",
+      "verse": "Lokmân 14",
+      "concept": "Yağmurlu bahar sabahı çiçekli dalda yuva; anne kuş yavrularını kanadıyla örtüyor, “zayıflık üstüne zayıflıkla” sözüyle yağmur diniyor, kanat açılıyor, güneş ışınları yuvaya düşüyor"
+    },
+    {
+      "n": 11,
+      "title": "Mağaradan Çıkış — Talâk 2-3",
+      "verse": "Talâk 2-3",
+      "concept": "Buz mavisi-turkuaz karanlık mağara; “bir çıkış yolu açar” sözüyle mağaranın ağzı aralanıyor, altın şafak güneşi ve ışık huzmeleri içeri doluyor, damlalar ışıldıyor, zeminde ışıktan yol beliriyor"
+    },
+    {
+      "n": 12,
+      "title": "Yokuştaki Yolcu — Bakara 286",
+      "verse": "Bakara 286",
+      "concept": "Sonbahar akşamı katman katman tepeler; sırtında yüküyle yokuşu çıkan küçük yolcu silueti; “gücünün yetmeyeceği” sözüyle bulutlar aralanıyor, güneş tepedeki ağacın ardından doğuyor, patika ışıkla aydınlanıyor, yapraklar savruluyor"
+    },
+    {
+      "n": 13,
+      "title": "Kuşların Su Kabı — Tirmizî, Birr 16",
+      "verse": "Tirmizî, Birr 16 (merhamet hadisi)",
+      "concept": "Bahar sabahı çiçek açmış badem ağacı; dibindeki taş su kabına “yeryüzündekilere” sözüyle kuşlar konup su içiyor, “gökteki” sözüyle güneş ışınları dallardan süzülüyor, pembe yapraklar savruluyor"
+    },
+    {
+      "n": 14,
+      "title": "Ay Işığında Sahil — Bakara 152",
+      "verse": "Bakara 152",
+      "concept": "Ay ışığında sakin sahil ve kayalık; dalgalar kıyıya gelip gidiyor, “ben de sizi anayım” sözüyle bulutlar aralanıyor, dolunay çıkıyor, denizde gümüş ay yolu parlıyor"
+    },
+    {
+      "n": 15,
+      "title": "Regaib Kandili — Mü'min 60",
+      "verse": "Mü'min 60",
+      "concept": "Yıldızlı gece ve ağaç siluetleri; kandil tebriki ve dua ayeti"
+    },
+    {
+      "n": "ornek",
+      "title": "Sözler tarzı örnek — Âl-i İmrân 139",
+      "verse": "Âl-i İmrân 139",
+      "concept": "Bu arada… yorulduğun günler için bir ayet; söze eşleşen hızlı gerçek hayat sahneleri"
+    },
+    {
+      "n": 16,
+      "title": "Nar Bahçesi — Hûd 115",
+      "verse": "Hûd 115",
+      "concept": "Şafakta taş avlulu bahçede genç nar ağacı; “iyilik” sözüyle çiçekler açıyor, “mükâfatını” sözüyle çiçekler kırmızı narlara dönüşüyor, güneş duvarın ardından doğuyor, huzmeler süzülüyor, kuş dala konuyor"
+    },
+    {
+      "n": 17,
+      "title": "Işıktan Köprü — Bakara 214",
+      "verse": "Bakara 214",
+      "concept": "Yeşim-zümrüt alacakaranlıkta sisli derin vadi; kenarda fenerli yolcu; “Allah'ın yardımı yakındır” sözüyle vadinin üstünde ışıktan köprü taş taş beliriyor, güneş doğup huzmeler yayılıyor, kuşlar geçiyor, yolcu köprüye adım atıyor"
+    },
+    {
+      "n": 20,
+      "title": "Çöl Gecesinde Ateş — Tâhâ 46",
+      "verse": "Tâhâ 46",
+      "concept": "Mor-lacivert çöl gecesinde kamp ateşi başında yalnız yolcu; “sizinle beraberim” sözüyle bulutlar aralanıp Samanyolu beliriyor, “görürüm” ile kayan yıldız ve yolcunun etrafını saran ışık"
+    },
+    {
+      "n": 18,
+      "title": "İki Çınar — Nisâ 36",
+      "verse": "Nisâ 36",
+      "concept": "İkindi vakti nehir kıyısında yaşlı, eğilmiş bir çınar ve genç bir çınar; “anne babaya iyilik edin” sözüyle genç ağacın dalı uzanıp yaşlı ağaca destek oluyor, yaşlı ağaç yeniden yapraklanıyor"
+    },
+    {
+      "n": 21,
+      "title": "Vakarla Yürüyen — Furkân 63",
+      "verse": "Furkân 63",
+      "concept": "İkindi güneşinde kızıl kaya kanyonunda toprak yol; vakarla yürüyen yolcu rüzgârın savurduğu tozda ilerliyor; “Selâm” sözüyle rüzgâr diniyor, toz çöküyor, yol kenarında beyaz çiçekler açıyor, kuşlar geçiyor"
+    },
+    {
+      "n": 22,
+      "title": "Yolu Bekleyen Baba — Yûsuf 87",
+      "verse": "Yûsuf 87",
+      "concept": "Soğuk mavi alacakaranlıkta tepede fenerli yaşlı baba ufka uzanan yolu bekliyor; “rahmetinden” sözüyle şafak pembeye dönüyor, güneş yolun ucunda doğuyor, yolda dönen iki yolcu beliriyor, kuşlar"
+    },
+    {
+      "n": 23,
+      "title": "Lavanta Tarlasında Af — Âl-i İmrân 134",
+      "verse": "Âl-i İmrân 134",
+      "concept": "Gök gürültülü mor akşamda lavanta tarlası ve tepede zeytin ağacı; “öfkelerini yutarlar” sözüyle şimşek ve yağmur diniyor, “affederler” ile bulutlar aralanıp güneş doğuyor, altın huzmeler tarlaya yayılıyor, kelebekler uçuşuyor"
+    },
+    {
+      "n": 24,
+      "title": "Ayçiçekleri Güne Dönüyor — Nahl 97",
+      "verse": "Nahl 97",
+      "concept": "Şafak öncesi gece mavisinde ayçiçeği tarlası; çiçekler boynu bükük; “güzel bir hayat” sözüyle güneş tepelerin ardından doğuyor, ayçiçekleri başını kaldırıp altın sarısı açıyor, arılar ve polenler uçuşuyor"
+    },
+    {
+      "n": 25,
+      "title": "Okyanusta Anne Balina — Ahkâf 15",
+      "verse": "Ahkâf 15",
+      "concept": "Derin okyanusta anne balina ve yavrusu; “zahmetle taşıdı” sözüyle anne yavrusunu sırtında ışığa doğru taşıyor, yüzeyden altın huzmeler iniyor, su lacivertten turkuaza dönüyor"
+    },
+    {
+      "n": 26,
+      "title": "Kuzey Işıklarında Dua — Bakara 186",
+      "verse": "Bakara 186",
+      "concept": "Karlı tundrada donmuş göl kıyısında fenerinin yanında el açmış yolcu; “ben çok yakınım” sözüyle kuzey ışıkları beliriyor ve göle yansıyor, “karşılık veririm” ile menekşe perdeler, kayan yıldız, parlayan fener"
+    },
+    {
+      "n": 27,
+      "title": "Babadan Oğula Fidan — Lokmân 17",
+      "verse": "Lokmân 17",
+      "concept": "Mercan-şeftali gün batımında tepede baba ile küçük oğlu el ele, yanlarında fidan; “sabret” sözüyle yıllar geçiyor: fidan ulu bir ağaca dönüşüyor, oğul büyüyüp bastonlu babasının elini tutuyor; “azim” sözüyle güneş huzmeleri ve ağaçtan kuşlar havalanıyor"
+    },
+    {
+      "n": 28,
+      "title": "Sisli Yamaçlarda Şafak — Duhâ 5",
+      "verse": "Duhâ 5",
+      "concept": "Sisli mavi-gri sabahta teraslı çay yamaçları ve bacası tüten köy evi; “verecek” sözüyle sis kalkıyor, güneş doğuyor, yamaçlar zümrüt yeşiline dönüyor; “razı olacaksın” ile altın huzmeler ve kuş sürüsü"
+    },
+    {
+      "n": 29,
+      "title": "Fırtınada Yanan Fener — Hadîd 4",
+      "verse": "Hadîd 4",
+      "concept": "Fırtınalı gece denizinde yelkenli; “O sizinle beraberdir” ile deniz feneri yanıyor, bulutlar aralanıyor, deniz duruluyor"
+    },
+    {
+      "n": 30,
+      "title": "Savanda Merhamet — Tirmizî, Birr 15",
+      "verse": "Tirmizî, Birr 15 (merhamet ve saygı hadisi)",
+      "concept": "Tozlu alacakaranlıkta su kenarında fil ailesi; “merhamet” sözüyle toz dağılıyor, dev güneş beliriyor, anne hortumunu yavrusuna uzatıyor; “saygı” sözüyle yaşlı fil ile anne hortumlarını kaldırıp selamlaşıyor, huzmeler ve kuşlar"
+    },
+    {
+      "n": 31,
+      "title": "Uçurtmalar — Rahmân 60",
+      "verse": "Rahmân 60",
+      "concept": "Bulutlu, rüzgârlı tepede dede ile torunu tek bir kırmızı uçurtma uçuruyor; “iyilikten başka” sözüyle bulutlar aralanıyor, güneş doğuyor, tepelerin ardından onlarca renkli uçurtma yükseliyor, çimenlerde çiçekler açıyor"
+    },
+    {
+      "n": 32,
+      "title": "Kozadan Kanada — Neml 62",
+      "verse": "Neml 62",
+      "concept": "Yağmurlu, loş bahçede dala asılı koza; “karşılık veren” sözüyle ışık iniyor, “sıkıntıyı gideren” sözüyle koza çatlıyor, içinden turuncu bir kelebek çıkıp kanatlanıyor, bahçe çiçek açıyor"
+    },
+    {
+      "n": 33,
+      "title": "Denize Giden Yol — Ankebût 69",
+      "verse": "Ankebût 69",
+      "concept": "Kuşbakışı gece kumsalında denize ulaşmaya çabalayan yavru deniz kaplumbağası; “yollarımıza” sözüyle kumda ışıktan bir yol açılıyor, deniz turkuaza dönüyor, dalga yavruyu denize alıyor, ardından kardeşleri geliyor"
+    },
+    {
+      "n": 34,
+      "title": "Kuyudaki Bereket — Kasas 24",
+      "verse": "Kasas 24",
+      "concept": "Mor alacakaranlıkta kurak toprağın kesitinde boş taş kuyu, inen kova ve solmuş hurma ağacı; “hayra” sözüyle yeraltı su damarları ışıldıyor, “muhtacım” sözüyle su yükselip taşıyor, güneş doğuyor, toprak çiçekleniyor, hurma yeşerip meyve veriyor"
+    }
+  ]
 }
