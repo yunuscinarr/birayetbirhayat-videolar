@@ -1,7 +1,7 @@
 {
   "aciklama": "Video otomasyonunun defteri. Kullanılan ayet/hadisler tekrar edilmez. video_aktif=false ise üretim durur.",
   "video_aktif": true,
-  "uretilen": 36,
+  "uretilen": 37,
   "ses": {
     "flow_id": "0JNo8fT6VW6f0yGE54Ci",
     "model_id": "eleven_v4",
@@ -10,14 +10,14 @@
     "voice_id": "She0IVAZSPQ68t5muAJV"
   },
   "kredi": {
-    "checkedAt": "2026-12-17T08:59:07Z",
+    "checkedAt": "2026-12-18T05:41:25Z",
     "limit": 10000,
     "notifiedAt": null,
     "out": false,
-    "remaining": 9527,
+    "remaining": 9395,
     "resetAt": "2027-01-15T18:37:30Z",
-    "kontrol": "2026-12-17T08:59:07Z",
-    "kalan": 9527
+    "kontrol": "2026-12-18T05:41:25Z",
+    "kalan": 9395
   },
   "kullanilan": [
     {
@@ -241,6 +241,12 @@
       "title": "Buzlu Pencere — Nahl 18",
       "verse": "Nahl 18",
       "concept": "Kış akşamı buz tutmuş pencere; pervazda sümbül, ekmek, çay ve portakallar; “nimetlerini” sözüyle buz çözülüyor, ağaçlar çiçekleniyor, “saymaya/sayıp” sözleriyle nimetler tek tek ışıldıyor, “bitiremezsiniz” ile sayısız çiçek, yaprak ve kuş, altın güneş"
+    },
+    {
+      "n": 37,
+      "title": "Eli Boş Dönmedim — Meryem 4",
+      "verse": "Meryem 4",
+      "concept": "Çivit mavisi mehtaplı gecede zeytinlikte, kuru yaşlı zeytin ağacının altında diz çöküp el açmış ak sakallı yaşlı adam; “saçım ağardı” sözüyle sakalı gümüşleniyor, “dua” sözüyle gökten ellerine ışık huzmesi iniyor, “hiç eli boş dönmedim” ile şafak doğuyor, ağaç yapraklanıp zeytin veriyor, güvercin dala konuyor"
     }
   ]
 }
