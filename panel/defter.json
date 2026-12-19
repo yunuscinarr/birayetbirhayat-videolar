@@ -1,7 +1,7 @@
 {
   "aciklama": "Video otomasyonunun defteri. Kullanılan ayet/hadisler tekrar edilmez. video_aktif=false ise üretim durur.",
   "video_aktif": true,
-  "uretilen": 38,
+  "uretilen": 39,
   "ses": {
     "flow_id": "0JNo8fT6VW6f0yGE54Ci",
     "model_id": "eleven_v4",
@@ -10,14 +10,14 @@
     "voice_id": "She0IVAZSPQ68t5muAJV"
   },
   "kredi": {
-    "checkedAt": "2026-12-19T01:40:56Z",
+    "checkedAt": "2026-12-19T03:40:52Z",
     "limit": 10000,
     "notifiedAt": null,
     "out": false,
-    "remaining": 8798,
+    "remaining": 8633,
     "resetAt": "2027-01-15T18:37:30Z",
-    "kontrol": "2026-12-19T01:40:56Z",
-    "kalan": 8798
+    "kontrol": "2026-12-19T03:40:52Z",
+    "kalan": 8633
   },
   "kullanilan": [
     {
@@ -253,6 +253,12 @@
       "title": "Annen, Sonra Annen — Buhârî, Edeb 2",
       "verse": "Buhârî, Edeb 2 (iyiliğe en layık kimdir hadisi)",
       "concept": "Şafak öncesi leylak-turkuaz dağ gölünde iskelede oturan anne ve ona yaslanan çocuk silueti; her “Annen” sözüyle sudan bir fener yükselip gök biraz daha pembeleşiyor (üç fener), “Baban” sözüyle güneş dağların ardından doğuyor, suda altın yol, kuşlar geçiyor"
+    },
+    {
+      "n": 39,
+      "title": "Turnaların Kalbi — Rûm 21",
+      "verse": "Rûm 21",
+      "concept": "Bakır-gül rengi kasvetli alacakaranlıkta sazlıklı gölde başları eğik iki turna; “sevgi” sözüyle kanat açıp birbirine yaklaşıyor, boyunlarıyla kalp oluşturuyorlar; “merhamet” sözüyle bulutlar aralanıp güneş kalbin ortasında doğuyor, gök kızıl-altına dönüyor, göle güneş yolu düşüyor, turna sürüsü V düzeninde geçiyor"
     }
   ]
 }
