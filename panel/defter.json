@@ -1,7 +1,7 @@
 {
   "aciklama": "Video otomasyonunun defteri. Kullanılan ayet/hadisler tekrar edilmez. video_aktif=false ise üretim durur.",
   "video_aktif": true,
-  "uretilen": 39,
+  "uretilen": 40,
   "ses": {
     "flow_id": "0JNo8fT6VW6f0yGE54Ci",
     "model_id": "eleven_v4",
@@ -10,14 +10,14 @@
     "voice_id": "She0IVAZSPQ68t5muAJV"
   },
   "kredi": {
-    "checkedAt": "2026-12-19T03:40:52Z",
+    "checkedAt": "2026-12-19T05:40:40Z",
     "limit": 10000,
     "notifiedAt": null,
     "out": false,
-    "remaining": 8633,
+    "remaining": 8481,
     "resetAt": "2027-01-15T18:37:30Z",
-    "kontrol": "2026-12-19T03:40:52Z",
-    "kalan": 8633
+    "kontrol": "2026-12-19T05:40:40Z",
+    "kalan": 8481
   },
   "kullanilan": [
     {
@@ -259,6 +259,12 @@
       "title": "Turnaların Kalbi — Rûm 21",
       "verse": "Rûm 21",
       "concept": "Bakır-gül rengi kasvetli alacakaranlıkta sazlıklı gölde başları eğik iki turna; “sevgi” sözüyle kanat açıp birbirine yaklaşıyor, boyunlarıyla kalp oluşturuyorlar; “merhamet” sözüyle bulutlar aralanıp güneş kalbin ortasında doğuyor, gök kızıl-altına dönüyor, göle güneş yolu düşüyor, turna sürüsü V düzeninde geçiyor"
+    },
+    {
+      "n": 40,
+      "title": "Pınarın Şifası — Enbiyâ 83",
+      "verse": "Enbiyâ 83",
+      "concept": "Arduvaz-çivit kasvetli gecede kayalık yamaçta kuru pınar, yapraksız incir ağacı ve el açıp diz çökmüş yolcu; “merhametlilerin” sözüyle kayadan ışıldayan pınar fışkırıyor, havuz doluyor, bulutlar aralanıp gümüş dolunay doğuyor, gök turkuaza dönüyor, ağaç yapraklanıyor, ateş böcekleri yükseliyor"
     }
   ]
 }
