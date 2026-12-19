@@ -1,7 +1,7 @@
 {
   "aciklama": "Video otomasyonunun defteri. Kullanılan ayet/hadisler tekrar edilmez. video_aktif=false ise üretim durur.",
   "video_aktif": true,
-  "uretilen": 37,
+  "uretilen": 38,
   "ses": {
     "flow_id": "0JNo8fT6VW6f0yGE54Ci",
     "model_id": "eleven_v4",
@@ -10,14 +10,14 @@
     "voice_id": "She0IVAZSPQ68t5muAJV"
   },
   "kredi": {
-    "checkedAt": "2026-12-18T05:41:25Z",
+    "checkedAt": "2026-12-19T01:40:56Z",
     "limit": 10000,
     "notifiedAt": null,
     "out": false,
-    "remaining": 9395,
+    "remaining": 8798,
     "resetAt": "2027-01-15T18:37:30Z",
-    "kontrol": "2026-12-18T05:41:25Z",
-    "kalan": 9395
+    "kontrol": "2026-12-19T01:40:56Z",
+    "kalan": 8798
   },
   "kullanilan": [
     {
@@ -247,6 +247,12 @@
       "title": "Eli Boş Dönmedim — Meryem 4",
       "verse": "Meryem 4",
       "concept": "Çivit mavisi mehtaplı gecede zeytinlikte, kuru yaşlı zeytin ağacının altında diz çöküp el açmış ak sakallı yaşlı adam; “saçım ağardı” sözüyle sakalı gümüşleniyor, “dua” sözüyle gökten ellerine ışık huzmesi iniyor, “hiç eli boş dönmedim” ile şafak doğuyor, ağaç yapraklanıp zeytin veriyor, güvercin dala konuyor"
+    },
+    {
+      "n": 38,
+      "title": "Annen, Sonra Annen — Buhârî, Edeb 2",
+      "verse": "Buhârî, Edeb 2 (iyiliğe en layık kimdir hadisi)",
+      "concept": "Şafak öncesi leylak-turkuaz dağ gölünde iskelede oturan anne ve ona yaslanan çocuk silueti; her “Annen” sözüyle sudan bir fener yükselip gök biraz daha pembeleşiyor (üç fener), “Baban” sözüyle güneş dağların ardından doğuyor, suda altın yol, kuşlar geçiyor"
     }
   ]
 }
