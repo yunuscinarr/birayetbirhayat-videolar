@@ -1,7 +1,7 @@
 {
   "aciklama": "Video otomasyonunun defteri. Kullanılan ayet/hadisler tekrar edilmez. video_aktif=false ise üretim durur.",
   "video_aktif": true,
-  "uretilen": 42,
+  "uretilen": 43,
   "ses": {
     "flow_id": "0JNo8fT6VW6f0yGE54Ci",
     "model_id": "eleven_v4",
@@ -10,14 +10,14 @@
     "voice_id": "She0IVAZSPQ68t5muAJV"
   },
   "kredi": {
-    "checkedAt": "2026-12-22T03:40:32Z",
+    "checkedAt": "2026-12-22T05:40:26Z",
     "limit": 10000,
     "notifiedAt": null,
     "out": false,
-    "remaining": 8214,
+    "remaining": 8106,
     "resetAt": "2027-01-15T18:37:30Z",
-    "kontrol": "2026-12-22T03:40:32Z",
-    "kalan": 8214
+    "kontrol": "2026-12-22T05:40:26Z",
+    "kalan": 8106
   },
   "kullanilan": [
     {
@@ -277,6 +277,12 @@
       "title": "Bulutların Üstünde Şafak — Âl-i İmrân 173",
       "verse": "Âl-i İmrân 173",
       "concept": "Leylak-çivit şafak öncesinde bulut denizinin üstünde kayalık zirvede sırt çantalı yolcu silueti; “yeter” sözüyle bulutlar aydınlanıyor, “vekildir” sözüyle yolcu ellerini açıyor, güneş bulut denizinden doğuyor, gök şeftali-altına dönüyor, huzmeler ve kuş sürüsü"
+    },
+    {
+      "n": 43,
+      "title": "Kardaki Kuşlar — A'râf 56",
+      "verse": "A'râf 56",
+      "concept": "Karlı gri-yeşil kış ikindisinde çam ormanı açıklığında kırmızı atkılı çocuk silueti kuşlara ekmek kırıntısı serpiyor; “rahmeti” sözüyle kar diniyor, bulutlar aralanıyor; “iyilik” ile kızılgerdanlar konuyor; “çok yakındır” sözüyle pembe-altın kış güneşi çamların arasından doğuyor, huzmeler, karda ışıltılar, kulübe pencereleri yanıyor"
     }
   ]
 }
