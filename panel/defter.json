@@ -1,7 +1,7 @@
 {
   "aciklama": "Video otomasyonunun defteri. Kullanılan ayet/hadisler tekrar edilmez. video_aktif=false ise üretim durur.",
   "video_aktif": true,
-  "uretilen": 40,
+  "uretilen": 41,
   "ses": {
     "flow_id": "0JNo8fT6VW6f0yGE54Ci",
     "model_id": "eleven_v4",
@@ -10,14 +10,14 @@
     "voice_id": "She0IVAZSPQ68t5muAJV"
   },
   "kredi": {
-    "checkedAt": "2026-12-19T05:40:40Z",
+    "checkedAt": "2026-12-22T01:41:01Z",
     "limit": 10000,
     "notifiedAt": null,
     "out": false,
-    "remaining": 8481,
+    "remaining": 8314,
     "resetAt": "2027-01-15T18:37:30Z",
-    "kontrol": "2026-12-19T05:40:40Z",
-    "kalan": 8481
+    "kontrol": "2026-12-22T01:41:01Z",
+    "kalan": 8314
   },
   "kullanilan": [
     {
@@ -265,6 +265,12 @@
       "title": "Pınarın Şifası — Enbiyâ 83",
       "verse": "Enbiyâ 83",
       "concept": "Arduvaz-çivit kasvetli gecede kayalık yamaçta kuru pınar, yapraksız incir ağacı ve el açıp diz çökmüş yolcu; “merhametlilerin” sözüyle kayadan ışıldayan pınar fışkırıyor, havuz doluyor, bulutlar aralanıp gümüş dolunay doğuyor, gök turkuaza dönüyor, ağaç yapraklanıyor, ateş böcekleri yükseliyor"
+    },
+    {
+      "n": 41,
+      "title": "Merhamet Kanadı — İsrâ 24",
+      "verse": "İsrâ 24",
+      "concept": "Yağmurlu adaçayı-gri sonbahar akşamında bankta oturan yaşlı anne-baba ve yanlarında ayakta duran evlat; “kanadını” sözüyle evlat şemsiyeyi kanat gibi açıp ebeveynlerinin üstüne eğiyor, “Rabbim” ile tepedeki evin pencereleri yanıyor, “merhamet et” sözüyle yağmur diniyor, bulutlar aralanıp bal-amber güneş doğuyor, ağaç altın-turuncuya dönüyor, yapraklar savruluyor"
     }
   ]
 }
