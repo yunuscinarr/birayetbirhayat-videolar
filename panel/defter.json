@@ -1,7 +1,7 @@
 {
   "aciklama": "Video otomasyonunun defteri. Kullanılan ayet/hadisler tekrar edilmez. video_aktif=false ise üretim durur.",
   "video_aktif": true,
-  "uretilen": 41,
+  "uretilen": 42,
   "ses": {
     "flow_id": "0JNo8fT6VW6f0yGE54Ci",
     "model_id": "eleven_v4",
@@ -10,14 +10,14 @@
     "voice_id": "She0IVAZSPQ68t5muAJV"
   },
   "kredi": {
-    "checkedAt": "2026-12-22T01:41:01Z",
+    "checkedAt": "2026-12-22T03:40:32Z",
     "limit": 10000,
     "notifiedAt": null,
     "out": false,
-    "remaining": 8314,
+    "remaining": 8214,
     "resetAt": "2027-01-15T18:37:30Z",
-    "kontrol": "2026-12-22T01:41:01Z",
-    "kalan": 8314
+    "kontrol": "2026-12-22T03:40:32Z",
+    "kalan": 8214
   },
   "kullanilan": [
     {
@@ -271,6 +271,12 @@
       "title": "Merhamet Kanadı — İsrâ 24",
       "verse": "İsrâ 24",
       "concept": "Yağmurlu adaçayı-gri sonbahar akşamında bankta oturan yaşlı anne-baba ve yanlarında ayakta duran evlat; “kanadını” sözüyle evlat şemsiyeyi kanat gibi açıp ebeveynlerinin üstüne eğiyor, “Rabbim” ile tepedeki evin pencereleri yanıyor, “merhamet et” sözüyle yağmur diniyor, bulutlar aralanıp bal-amber güneş doğuyor, ağaç altın-turuncuya dönüyor, yapraklar savruluyor"
+    },
+    {
+      "n": 42,
+      "title": "Bulutların Üstünde Şafak — Âl-i İmrân 173",
+      "verse": "Âl-i İmrân 173",
+      "concept": "Leylak-çivit şafak öncesinde bulut denizinin üstünde kayalık zirvede sırt çantalı yolcu silueti; “yeter” sözüyle bulutlar aydınlanıyor, “vekildir” sözüyle yolcu ellerini açıyor, güneş bulut denizinden doğuyor, gök şeftali-altına dönüyor, huzmeler ve kuş sürüsü"
     }
   ]
 }
